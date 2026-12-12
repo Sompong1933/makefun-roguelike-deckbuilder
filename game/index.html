@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERDECK — Climb of the Hollow Furnace</title>
+<meta name="description" content="EMBERDECK is an original roguelike deckbuilder: climb a branching map of fifteen floors through monster rooms, elites, shops, rests and strange events, building a deck card by card — energy, hand, draw and discard piles, enemy intents, relics and potions — until you face the Hollow Furnace at the top. Keyboard and mouse, offline, no network requests.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0710; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="EMBERDECK, a roguelike deckbuilder. Choose rooms on the map, play cards from your hand with energy, read enemy intents, and climb to the boss."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
